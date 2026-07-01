@@ -170,7 +170,7 @@ Build and run with Docker:
 docker compose up --build
 ```
 
-The Streamlit app will be available at `http://localhost:8501`.
+The Streamlit app will be available at `[http://localhost:8501](https://rent-prediction-dgkdgzd64fc9dyr3gt6wbb.streamlit.app/)`.
 
 ## 🧪 Testing
 
