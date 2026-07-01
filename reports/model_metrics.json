@@ -1,0 +1,58 @@
+{
+  "best_model": "random_forest",
+  "best_params": {
+    "max_depth": 20,
+    "min_samples_split": 5,
+    "n_estimators": 100
+  },
+  "cv_rmse": 57522.84000346965,
+  "test_rmse": 42115.57813780162,
+  "test_mae": 13146.212212407552,
+  "test_r2": 0.7012992795491222,
+  "feature_names": [
+    "BHK",
+    "Size",
+    "Floor Level",
+    "Area Type",
+    "City",
+    "Furnishing Status",
+    "Tenant Preferred",
+    "Bathroom"
+  ],
+  "comparison": [
+    {
+      "model": "ridge",
+      "cv_rmse": 58999.31567376629,
+      "test_rmse": 59535.95359818604,
+      "test_mae": 25310.204356965252,
+      "test_r2": 0.4030892987508765,
+      "best_params": {
+        "model__alpha": 100.0
+      }
+    },
+    {
+      "model": "random_forest",
+      "cv_rmse": 57522.84000346965,
+      "test_rmse": 42115.57813780162,
+      "test_mae": 13146.212212407552,
+      "test_r2": 0.7012992795491222,
+      "best_params": {
+        "max_depth": 20,
+        "min_samples_split": 5,
+        "n_estimators": 100
+      }
+    },
+    {
+      "model": "gradient_boosting",
+      "cv_rmse": 55598.828933774625,
+      "test_rmse": 43804.91909734208,
+      "test_mae": 14674.344168196978,
+      "test_r2": 0.6768556985733867,
+      "best_params": {
+        "learning_rate": 0.05,
+        "max_depth": 3,
+        "n_estimators": 100
+      }
+    }
+  ]
+}
