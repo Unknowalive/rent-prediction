@@ -224,6 +224,6 @@ This project is licensed under the [MIT License](LICENSE).
 
 ## 👤 Author
 
-**Unknowalive** — [GitHub](https://github.com/Unknowalive)
+**UJJWAL KUMAR** — [GitHub](https://github.com/Unknowalive)
 
 Built as a production-grade ML engineering portfolio project.
